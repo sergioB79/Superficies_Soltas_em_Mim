@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Superfícies Soltas em Mim — Espiral</title>
+    <meta name="description" content="Superfícies Soltas em Mim — poemas para quem vive entre silêncios" />
+    <link rel="preload" href="styles.css" as="style" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Topo">
+      <div class="brand">
+        <span class="title">Superfícies Soltas em Mim</span>
+        <span class="subtitle">poemas para quem vive entre silêncios</span>
+      </div>
+      <nav class="view-tabs" aria-label="Vistas do site">
+        <button class="tab is-active" data-view="spiral" aria-pressed="true">Espiral</button>
+        <button class="tab" data-view="movements" aria-pressed="false">Movimentos</button>
+      </nav>
+        <div class="brand-cover">
+          <img src="capa.png" alt="Capa do livro Superfícies Soltas em Mim" class="cover-img" />
+          <div class="cover-caption">
+            <div>Manuscrito pronto.</div>
+            <div>À espera de casa.</div>
+          </div>
+        </div>
+    </header>
+
+    <main id="app" class="app">
+      <section id="view-spiral" class="view view-spiral" aria-labelledby="spiral-label">
+        <h1 id="spiral-label" class="sr-only">Espiral de Palavras</h1>
+        <div class="spiral-wrap">
+          <svg id="filaments" class="filaments" aria-hidden="true"></svg>
+          <div id="words" class="words" aria-live="polite"></div>
+        </div>
+        <div class="hint">arrasta/roda • toca palavras • tecla “-” para editores</div>
+      </section>
+
+      <section id="view-movements" class="view view-movements is-hidden" aria-labelledby="movements-label">
+        <h1 id="movements-label" class="sr-only">Movimentos do Livro</h1>
+        <div class="movements">
+          <article class="movement">
+            <h2>Abertura</h2>
+            <p>Uma porta entreaberta: o tom do livro e o primeiro pacto com quem lê</p>
+          </article>
+          <article class="movement">
+            <h2>I. O Primeiro Silêncio</h2>
+            <p>Poemas do antes, da origem da fissura. Onde o silêncio deixa de ser falta e começa a ser matéria.</p>
+          </article>
+          <article class="movement">
+            <h2>II. A Matéria Irreal</h2>
+            <p>Quando a realidade já não chega. Imagens, sonhos e desvios para dizer o que não cabia em discurso direto.</p>
+          </article>
+          <article class="movement">
+            <h2>III. A Mudança que nos Pensa</h2>
+            <p>Momentos em que a vida decide por nós. Transições, despedidas e começos interiores.</p>
+          </article>
+          <article class="movement">
+            <h2>IV. A Arte do Invisível</h2>
+            <p>O treino de escutar o que nunca chega a ser dito em voz alta. Gestos pequenos que ainda assim nos transformam.</p>
+          </article>
+          <article class="movement">
+            <h2>V. Epílogo</h2>
+            <p>Onde a voz regressa às suas superfícies. Não um fim, mas um outro começo.</p>
+          </article>
+          <article class="movement">
+            <h2>VI. Posfácio</h2>
+            <p>Um comentário íntimo ao percurso – olhar para trás a partir de dentro.</p>
+          </article>
+          <div class="cta">Se algo em ti tremeu ao ler estes fragmentos, o resto do livro espera por ti.</div>
+        </div>
+      </section>
+    </main>
+
+    <button id="publishers-btn" class="publishers-btn" aria-haspopup="dialog" aria-controls="publishers-sheet" aria-expanded="false">Para editores</button>
+
+    <div id="definition" class="definition-overlay is-hidden" role="dialog" aria-modal="true" aria-label="Janela de definição e fragmento">
+      <div class="definition-inner">
+        <div class="definition-art" aria-hidden="true"></div>
+        <div class="definition-body">
+          <h3 id="def-word" class="def-word"></h3>
+          <p id="def-text" class="def-text"></p>
+          <div class="def-actions">
+            <button id="def-next" class="def-next" aria-label="Ver outro fragmento">Outro</button>
+            <button id="def-close" class="def-close" aria-label="Fechar">Fechar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <aside id="publishers-sheet" class="publishers-sheet is-hidden" aria-modal="true" aria-labelledby="pub-title" role="dialog">
+      <div class="sheet-inner">
+        <div class="sheet-header">
+          <h2 id="pub-title">Para editores e publishers</h2>
+          <button id="sheet-close" class="sheet-close" aria-label="Fechar painel">Fechar</button>
+        </div>
+        <section class="sheet-section">
+          <h3>Elevator pitch</h3>
+          <p>
+            <strong>Superfícies Soltas em Mim</strong> é um livro de poemas e fragmentos em prosa que parte do silêncio como território e da superfície como mapa visível.
+            Não procura oferecer respostas: ensaia formas de nomear o intervalo entre o que se sente e o que não chega a ser dito.
+            Estruturado em movimentos e atravessado por um “dicionário em espiral” de palavras recorrentes, o livro convida o leitor a reconhecer-se nesse espaço de quase-verdade,
+            onde a linguagem é fresta e não explicação.
+          </p>
+        </section>
+        <section class="sheet-section">
+          <h3>Dados básicos</h3>
+          <ul class="data-list">
+            <li><strong>Título:</strong> Superfícies Soltas em Mim</li>
+            <li><strong>Subtítulo:</strong> poemas para quem vive entre silêncios</li>
+            <li><strong>Género:</strong> Poesia e prosa poética (com elementos ensaísticos)</li>
+            <li><strong>Idioma:</strong> Português (Portugal)</li>
+            <li><strong>Extensão aproximada:</strong> cerca de 90 páginas A5 (a definir em paginação final)</li>
+            <li><strong>Status:</strong> Manuscrito concluído, inédito, disponível para leitura integral</li>
+            <li><strong>Formato:</strong> Livro de poemas organizado em movimentos, com manifesto de abertura,
+              secções numeradas e um “dicionário” recorrente em espiral</li>
+          </ul>
+        </section>
+        <section class="sheet-section">
+          <h3>Conceito & intenção</h3>
+          <p>
+            Silêncio como território, linguagem como superfície, corpo como lugar onde ambos se encontram.
+            O livro parte da experiência de viver “entre silêncios” — o não-dito, o quase-dito, o indizível — e tenta dar-lhe forma sem a domesticar.
+            Em vez de organizar a dor em narrativas fechadas, os poemas trabalham a fresta:
+            aquilo que se entreabre e deixa ver o suficiente para ser reconhecido, sem perder a sua opacidade própria.
+          </p>
+        </section>
+        <section class="sheet-section">
+          <h3>Estrutura & dispositivos</h3>
+          <p>
+            <strong>Superfícies Soltas em Mim</strong> é construído em movimentos, não em peças isoladas.
+            Há um texto de abertura que funciona como manifesto, quatro blocos principais
+            (<em>O Primeiro Silêncio</em>, <em>A Matéria Irreal</em>, <em>A Mudança que nos Pensa</em>, <em>A Arte do Invisível</em>)
+            e um “dicionário em espiral” que organiza palavras recorrentes em micro-definições.
+            Esse dicionário funciona como dispositivo de leitura: as mesmas palavras reaparecem deslocadas ao longo do livro,
+            criando ressonâncias internas e um mapa simbólico da experiência.
+            As imagens e ilustrações são pensadas como extensões visuais desta lógica de superfícies e frestas, nunca como simples ornamentação.
+          </p>
+        </section>
+        <section class="sheet-section">
+          <h3>Leitor-alvo</h3>
+          <p>
+            Leitores de poesia contemporânea interessados em temas como memória, identidade, exílio interior, saúde mental e corpo.
+            Pessoas que se reconhecem “entre lugares” — entre o íntimo e o público, entre o que conseguem dizer e o que lhes fica preso na garganta.
+            O livro dialoga com quem já lê poesia portuguesa recente, mas também com leitores vindos do ensaio e da reflexão sobre clínica, linguagem e silêncio,
+            que procuram um texto que escute em vez de explicar.
+          </p>
+        </section>
+        <section class="sheet-section">
+          <h3>Sobre o autor</h3>
+          <p>
+            <strong>Tomás Nazário</strong> é autor português, com trabalho entre poesia, prosa e ensaio sobre escuta, corpo e linguagem.
+            Mantém, há vários anos, um percurso de escrita que cruza a experiência pessoal com uma atenção clínica ao silêncio, à saúde mental
+            e às formas como o corpo guarda memória.
+            É autor dos manuscritos <em>Alma Fora do Manual</em> (ensaio literário sobre diagnóstico e escuta clínica)
+            e <em>Depois Apago a Luz – Poemas de Ausência e Resistência</em>, ambos em fase de circulação restrita.
+            <em>Superfícies Soltas em Mim</em> é o seu primeiro livro de poesia preparado para submissão formal a editoras.
+            <br />
+            Contacto: email de contacto·site ou portfolio, se quiser
+          </p>
+        </section>
+        <section class="sheet-section">
+          <h3>Amostra & contacto</h3>
+          <p>
+            Está disponível um excerto em PDF com o manifesto de abertura e uma seleção de poemas do primeiro movimento.
+            O manuscrito completo pode ser enviado em formato PDF mediante pedido por email ou através do botão abaixo.
+          </p>
+          <div class="cta-row">
+            <a class="link-btn" href="excerto.pdf" download target="_blank" rel="noopener">
+              Descarregar excerto em PDF
+            </a>
+            <a class="link-btn link-secondary" id="mailto-manuscrito">
+              Pedir manuscrito completo
+            </a>
+          </div>
+          <p class="small-note">sergiobatalha79+tomasnazario@gmail.com</p>
+        </section>
+      </div>
+    </aside>
+
+    <div id="cover-modal" class="definition-overlay is-hidden" role="dialog" aria-modal="true" aria-label="Capa ampliada">
+      <div class="cover-modal-inner">
+        <img src="capa.png" alt="Capa do livro ampliada" class="cover-modal-img" />
+      </div>
+    </div>
+
+    <script defer src="data.js"></script>
+    <script defer src="app.js"></script>
+  </body>
+  </html>
